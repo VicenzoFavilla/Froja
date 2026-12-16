@@ -1,0 +1,12 @@
+services:
+  mongodb:
+    image: mongo:7
+    container_name: forja-mongo
+    restart: unless-stopped
+    ports:
+      - "27017:27017"
+    volumes:
+      - forja_mongo_data:/data/db
+
+volumes:
+  forja_mongo_data:

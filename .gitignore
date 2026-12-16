@@ -1,0 +1,18 @@
+# Entornos y secretos Python
+backend/.venv/
+backend/.env
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+
+# Artefactos y cachés locales Flutter / IDE
+frontend/build/
+frontend/.dart_tool/
+frontend/.idea/
+frontend/*.iml
+.vscode/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
